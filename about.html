@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | SentimentAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2 class="logo">SentimentAI</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="analyze.html">Analyze</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="page wide">
+    <h1 class="page-title">How it works</h1>
+    <p class="sub">From raw customer feedback to clear insights, in five steps.</p>
+
+    <section class="steps">
+      <div class="step"><div class="num">1</div><h3>Input</h3><p>Feedback is typed in or uploaded as a CSV file.</p></div>
+      <div class="step"><div class="num">2</div><h3>Preprocessing</h3><p>Text is lowercased and cleaned. Stopwords are removed, then words are tokenized and lemmatized.</p></div>
+      <div class="step"><div class="num">3</div><h3>Feature extraction</h3><p>Words are converted into numbers using TF-IDF.</p></div>
+      <div class="step"><div class="num">4</div><h3>Model</h3><p>A trained classifier predicts Positive, Negative or Neutral with a confidence score.</p></div>
+      <div class="step"><div class="num">5</div><h3>Output</h3><p>Results appear as cards, tables and dashboard charts.</p></div>
+    </section>
+
+    <section class="panel" style="margin-top:30px">
+      <h2>Technologies</h2>
+      <div class="chips">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Chart.js</span>
+        <span>Python</span><span>Scikit-learn</span><span>Flask</span>
+      </div>
+      <p class="note">Note: This is a front-end prototype. The sentiment logic is currently a simple placeholder and will be replaced by a trained machine learning model.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 SentimentAI | Project by Seenivasan and Prabakaran </footer>
+</body>
+</html>

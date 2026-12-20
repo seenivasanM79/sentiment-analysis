@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SentimentAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2 class="logo">SentimentAI</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="analyze.html">Analyze</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="page wide">
+    <h1 class="page-title">Dashboard</h1>
+    <p class="sub" id="dataNote"></p>
+
+    <section class="stats">
+      <div class="stat"><span>Total reviews</span><b id="sTotal">0</b></div>
+      <div class="stat pos"><span>Positive</span><b id="sPos">0%</b></div>
+      <div class="stat neg"><span>Negative</span><b id="sNeg">0%</b></div>
+      <div class="stat neu"><span>Neutral</span><b id="sNeu">0%</b></div>
+    </section>
+
+    <section class="grid2">
+      <div class="panel">
+        <h2>Sentiment split</h2>
+        <canvas id="pieChart"></canvas>
+      </div>
+      <div class="panel">
+        <h2>Frequent words</h2>
+        <div id="cloud" class="cloud"></div>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-top:24px">
+      <h2>⚠ Needs attention</h2>
+      <p class="sub">Negative reviews with the highest confidence.</p>
+      <ul id="alerts" class="alerts"></ul>
+    </section>
+  </main>
+
+  <footer>© 2026 SentimentAI | Project by Seenivasan and Prabakaran </footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/store.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analyze | SentimentAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2 class="logo">SentimentAI</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="analyze.html" class="active">Analyze</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+
+    <!-- Single review -->
+    <section class="panel">
+      <h2>Analyze a single review</h2>
+      <p class="sub">Type or paste customer feedback and see how it feels.</p>
+      <textarea id="reviewInput" placeholder="e.g. The delivery was late and the packaging was damaged."></textarea>
+      <button class="btn" id="analyzeBtn">Analyze</button>
+
+      <div id="resultCard" class="result hidden">
+        <div class="emoji" id="resEmoji"></div>
+        <div>
+          <h3 id="resLabel"></h3>
+          <p class="sub">Confidence: <b id="resConf"></b></p>
+          <div class="bar"><span id="resBar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"><span>OR</span></div>
+
+    <!-- Bulk upload -->
+    <section class="panel">
+      <h2>Analyze in bulk</h2>
+      <p class="sub">Upload a CSV file with a column named <code>review</code> (or <code>text</code>).</p>
+
+      <label class="dropzone" for="fileInput">
+        <span>📂</span>
+        <p id="fileName">Click to choose a CSV file</p>
+      </label>
+      <input type="file" id="fileInput" accept=".csv" hidden>
+
+      <div id="previewBox" class="hidden">
+        <h3>Preview <small id="rowCount"></small></h3>
+        <div class="table-wrap"><table id="previewTable"></table></div>
+        <button class="btn" id="bulkBtn">Analyze all</button>
+      </div>
+
+      <div id="bulkResults" class="hidden">
+        <h3>Results</h3>
+        <div class="table-wrap"><table id="resultTable"></table></div>
+        <div class="actions">
+          <button class="btn ghost" id="downloadBtn">⬇ Download CSV</button>
+          <a href="dashboard.html" class="btn">View Dashboard →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2026 SentimentAI | Project by Seenivasan and Prabakaran </footer>
+  <script src="js/store.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
